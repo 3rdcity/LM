@@ -73,7 +73,7 @@ ${hero({
         <h2 class="h2 reveal">Support shaped around <br><em class="s">your</em> life</h2>
       </div>
       <div class="stack" style="gap: 20px; max-width: 380px">
-        <p style="font-size: 15px; line-height: 1.65">These are the spaces I pour my energy and heart into. From conversations that stretch us, to experiences that [COPY TO COME]</p>
+        <p style="font-size: 15px; line-height: 1.65">These are the spaces I pour my energy and heart into.</p>
         <a class="btn btn-primary" href="/about#ventures">See what I'm building</a>
       </div>
     </div>

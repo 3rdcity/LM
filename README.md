@@ -98,7 +98,7 @@ Decisions taken on the brief's "known issues", for the client to confirm:
 
 - "Stillwell" is gone everywhere. The logo is *Leya.M* and the footer reads "© Leya Mnangagwa".
 - Every page uses the same nav (Home · About · Stories · Philanthropy · Contact) and the same header button, **"Say hello · Get in touch"**, linking to the contact form.
-- On the home page, the therapy-practice sections are **removed**: "Why Stillwell", the FAQ and the booking form. The three venture cards stay, but their therapy descriptions are swapped for wording that already appears on the about and philanthropy designs. The services intro sentence was cut off in the design, so it ends in `[COPY TO COME]`.
+- On the home page, the therapy-practice sections are **removed**: "Why Stillwell", the FAQ and the booking form. The three venture cards stay, but their therapy descriptions are swapped for wording that already appears on the about and philanthropy designs. The services intro sentence was cut off in the design, so only its first, complete sentence is used.
 - The fixed 932px height on the home about section is gone.
 - The article page drops the therapy "Book a free call" box, and the journal intro no longer mentions therapists.
 - The admin keeps the posts editor from the design and adds working Messages and Subscribers screens. The Dashboard, Pages, Media and Settings links in the design had nothing behind them, so they're left out.

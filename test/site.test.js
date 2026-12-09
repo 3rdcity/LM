@@ -192,3 +192,9 @@ test('article byline has no role, and Leya\'s posts carry her bio', async () => 
   assert.doesNotMatch(gp, /faith-led entrepreneur/, 'no Leya bio under another author');
   await store.deletePost(guest.id);
 });
+
+test('no [COPY TO COME] placeholders on any page', async () => {
+  for (const p of ['/', '/about', '/stories', '/philanthropy', '/contact']) {
+    assert.doesNotMatch(await (await get(p)).text(), /COPY TO COME/, p);
+  }
+});
